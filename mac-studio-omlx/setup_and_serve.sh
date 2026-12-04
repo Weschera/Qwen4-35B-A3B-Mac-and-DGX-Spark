@@ -15,7 +15,7 @@ case "$QUANT" in
 esac
 
 echo "=== 1. Install / upgrade oMLX 0.8.5 via Homebrew ==="
-brew list omlx >/dev/null 2>&1 || brew install jundot/tap/omlx || brew install omlx
+brew list omlx >/dev/null 2>&1 || brew install jundot/omlx/omlx
 
 echo "=== 2. Day-0 Fix #1: install xgrammar into Homebrew oMLX's embedded Python ==="
 OMLX_PY="$(brew --prefix omlx)/libexec/bin/python"
